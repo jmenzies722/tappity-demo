@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a42"/><stop offset="1" stop-color="#0a0d18"/></linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#6fb0ff" stop-opacity=".95"/><stop offset=".55" stop-color="#4c84dc" stop-opacity=".45"/><stop offset="1" stop-color="#4c84dc" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb8ff"/><stop offset="1" stop-color="#3f73c8"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f7ff"/><stop offset="1" stop-color="#a9ceff"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".3" stop-color="#fff" stop-opacity=".06"/></linearGradient>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/>
+  <g clip-path="url(#tile)"><ellipse cx="512" cy="640" rx="430" ry="330" fill="url(#halo)"/></g>
+  <path d="M352 330H672Q716 330 726 374L782 660Q792 732 720 732H304Q232 732 242 660L298 374Q308 330 352 330Z" fill="url(#skirt)"/>
+  <rect x="316" y="306" width="392" height="330" rx="78" fill="url(#top)"/>
+  <rect x="318" y="308" width="388" height="326" rx="76" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="4"/>
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="url(#rim)" stroke-width="6"/>
+</svg>
